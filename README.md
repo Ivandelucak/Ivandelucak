@@ -35,7 +35,7 @@ Cloud
 ## Proyectos destacados
 
 ### Earh Salud
-Plataforma web para servicios de salud y atención domiciliaria.
+Plataforma web enfocada en servicios de salud y atención domiciliaria. El proyecto incluye una arquitectura moderna basada en componentes reutilizables, optimización SEO y diseño responsive.
 
 Tecnologías:
 Next.js  
