@@ -1,16 +1,51 @@
-## Hi there 👋
+# Iván De Luca Kanina
 
-<!--
-**Ivandelucak/Ivandelucak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer & IT Support Technician
 
-Here are some ideas to get you started:
+Desarrollador web con experiencia en .NET, Angular, React y Node.js.
+Además cuento con experiencia práctica en diagnóstico de hardware, reparación electrónica y troubleshooting de sistemas informáticos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Actualmente cursando Analista Programador en la Universidad Abierta Interamericana.
+
+---
+
+## Tecnologías
+
+Backend
+- .NET / .NET Core
+- Node.js
+
+Frontend
+- Angular
+- React
+- Next.js
+- TailwindCSS
+
+Bases de datos
+- SQL Server
+- MySQL
+- MongoDB
+
+Cloud
+- Azure
+- AWS
+
+---
+
+## Proyectos destacados
+
+### Earh Salud
+Plataforma web para servicios de salud y atención domiciliaria.
+
+Tecnologías:
+Next.js  
+React  
+TypeScript  
+TailwindCSS
+
+---
+
+## Contacto
+
+LinkedIn  
+linkedin.com/in/ivan-de-luca-kanina
